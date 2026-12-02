@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>圣多纳释放法 | 3分钟情绪释放指南 · 세도나 메서드</title>
+  <meta name="description" content="为高压、焦虑与情绪内耗人群打造的圣多纳释放法（Sedona Method）静态引导页，3分钟完成一次四步情绪释放练习。" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+      scroll-behavior: smooth;
+    }
+    .breath-ring {
+      animation: breathe 6s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); opacity: 0.55; }
+      50% { transform: scale(1.08); opacity: 0.9; }
+    }
+  </style>
+</head>
+<body class="bg-[#FAF8F5] text-slate-800 antialiased overflow-x-hidden">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-[#FAF8F5]/90 backdrop-blur border-b border-stone-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2 font-semibold text-slate-900 tracking-tight shrink-0">
+        <span class="w-8 h-8 rounded-full bg-emerald-700 text-white flex items-center justify-center text-sm font-bold">S</span>
+        <span data-i18n="brand">圣多纳释放法</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+        <a href="#practice" class="hover:text-emerald-800 transition-colors" data-i18n="navPractice">在线练习</a>
+        <a href="#wants" class="hover:text-emerald-800 transition-colors" data-i18n="navWants">四大核心欲望</a>
+        <a href="#method" class="hover:text-emerald-800 transition-colors" data-i18n="navMethod">方法起源</a>
+        <a href="#faq" class="hover:text-emerald-800 transition-colors" data-i18n="navFaq">常见问题</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <div class="inline-flex rounded-lg border border-stone-300 bg-white p-0.5 text-xs font-medium" role="group" aria-label="Language switcher">
+          <button type="button" id="btn-zh" class="px-2.5 py-1 rounded-md bg-emerald-700 text-white transition-colors">中文</button>
+          <button type="button" id="btn-ko" class="px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition-colors">한국어</button>
+        </div>
+        <button type="button" id="open-cta-nav" class="px-3.5 py-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-medium transition-colors shrink-0" data-i18n="navCta">
+          加入共修
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-12 pb-14 md:pt-20 md:pb-20">
+      <div class="grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-7 space-y-6">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100/80 text-emerald-900 text-xs font-medium" data-i18n="heroBadge">
+            面向职场高压、焦虑内耗与睡前思绪过多人群
+          </span>
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 leading-tight tracking-tight" data-i18n="heroTitle">
+            不必压抑情绪，也无需反复分析——用 3 分钟学会“放下”
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed" data-i18n="heroSubtitle">
+            圣多纳释放法（The Sedona Method）通过 4 个简单温和的自我提问，帮你在当下松开对焦虑、愤怒或控制欲的紧握，恢复内心平静与行动力。
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="#practice" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-base shadow-sm transition-colors" data-i18n="heroPrimaryBtn">
+              立即开始 3 分钟引导练习
+            </a>
+            <button type="button" id="open-cta-hero" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl border border-stone-300 bg-white hover:bg-stone-50 text-slate-800 font-semibold text-base transition-colors" data-i18n="heroSecondaryBtn">
+              报名周末共修体验
+            </button>
+          </div>
+        </div>
+
+        <div class="md:col-span-5">
+          <div class="relative rounded-3xl bg-gradient-to-br from-emerald-50 via-stone-50 to-amber-50/70 border border-stone-200 p-7 sm:p-8 shadow-sm">
+            <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-emerald-200/60 flex items-center justify-center breath-ring">
+              <div class="w-11 h-11 rounded-full bg-emerald-700/90 flex items-center justify-center text-white text-lg font-semibold">
+                ○
+              </div>
+            </div>
+            <p class="text-center text-sm font-medium text-emerald-900 mb-3" data-i18n="heroCardTitle">
+              握紧的拳头，只需松开手指
+            </p>
+            <p class="text-center text-sm text-slate-600 leading-relaxed" data-i18n="heroCardDesc">
+              就像手里的笔一样，情绪并不是你本身，只是你此刻正抓着不放的感受。你随时可以选择允许它存在，然后轻轻放下。
+            </p>
+            <div class="mt-6 pt-5 border-t border-stone-200/80 grid grid-cols-3 gap-2 text-center text-xs text-slate-600">
+              <div>
+                <div class="font-semibold text-slate-900" data-i18n="heroMetric1Title">4 个提问</div>
+                <div data-i18n="heroMetric1Sub">随时可用</div>
+              </div>
+              <div>
+                <div class="font-semibold text-slate-900" data-i18n="heroMetric2Title">零门槛</div>
+                <div data-i18n="heroMetric2Sub">无需冥想基础</div>
+              </div>
+              <div>
+                <div class="font-semibold text-slate-900" data-i18n="heroMetric3Title">纯静态工具</div>
+                <div data-i18n="heroMetric3Sub">隐私留存本地</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Practice Tool -->
+    <section id="practice" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+      <div class="rounded-3xl bg-white border border-stone-200 shadow-sm p-6 sm:p-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-stone-100">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900" data-i18n="practiceTitle">
+              四步情绪释放交互练习
+            </h2>
+            <p class="text-sm text-slate-600 mt-1" data-i18n="practiceSubtitle">
+              无论回答“是”或“否”都完全正常，只需如实觉察当下的感受。
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full bg-stone-100 text-slate-700 self-start sm:self-auto">
+            <span data-i18n="roundLabel">当前轮次</span>:
+            <span id="round-count" class="font-bold text-emerald-800">1</span>
+          </div>
+        </div>
+
+        <!-- Step 0: Setup -->
+        <div id="step-setup" class="pt-6 space-y-6">
+          <div>
+            <label class="block text-sm font-semibold text-slate-800 mb-3" data-i18n="emotionLabel">
+              1. 选择或输入此刻困扰你的感受
+            </label>
+            <div class="flex flex-wrap gap-2 mb-3" id="emotion-presets"></div>
+            <input
+              type="text"
+              id="custom-emotion"
+              class="w-full rounded-xl border border-stone-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600"
+              placeholder="或者用一句话写下你现在的感受（例如：担心明天的汇报）"
+            />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="intensity-before" class="text-sm font-semibold text-slate-800" data-i18n="intensityLabel">
+                2. 此刻情绪强度（1 = 很轻，10 = 非常强烈）
+              </label>
+              <span id="intensity-before-val" class="text-base font-bold text-emerald-800">6 / 10</span>
+            </div>
+            <input type="range" id="intensity-before" min="1" max="10" value="6" class="w-full accent-emerald-700 cursor-pointer" />
+          </div>
+
+          <div class="pt-2">
+            <button type="button" id="start-release-btn" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-base transition-colors" data-i18n="startBtn">
+              进入第一步：觉察与允许
+            </button>
+          </div>
+        </div>
+
+        <!-- Steps 1-4: Guided Questions -->
+        <div id="step-guided" class="hidden pt-8 space-y-6">
+          <div class="flex items-center justify-between text-xs text-slate-500">
+            <span id="active-focus-pill" class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 font-medium"></span>
+            <span id="step-indicator" class="font-semibold text-slate-700"></span>
+          </div>
+
+          <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden">
+            <div id="progress-bar" class="bg-emerald-700 h-full transition-all duration-300" style="width: 25%"></div>
+          </div>
+
+          <div class="rounded-2xl bg-[#FAF8F5] border border-stone-200 p-6 sm:p-8 text-center space-y-4">
+            <p id="question-kicker" class="text-xs uppercase tracking-wider font-semibold text-emerald-800"></p>
+            <h3 id="question-text" class="text-xl sm:text-2xl font-bold text-slate-900 leading-snug"></h3>
+            <p id="question-hint" class="text-sm text-slate-600 max-w-xl mx-auto leading-relaxed"></p>
+          </div>
+
+          <div id="answer-buttons" class="flex flex-wrap justify-center gap-3"></div>
+
+          <div class="flex justify-between items-center pt-2 text-xs text-slate-500">
+            <button type="button" id="back-step-btn" class="hover:text-slate-800 underline" data-i18n="backStep">返回上一步</button>
+            <button type="button" id="reset-btn" class="hover:text-slate-800 underline" data-i18n="resetPractice">重新选择情绪</button>
+          </div>
+        </div>
+
+        <!-- Step 5: Check-in & Loop -->
+        <div id="step-result" class="hidden pt-8 space-y-6">
+          <div class="rounded-2xl bg-emerald-50/70 border border-emerald-200 p-6 sm:p-8 space-y-5">
+            <h3 class="text-xl font-bold text-slate-900" data-i18n="resultTitle">
+              感受一下：现在这个情绪还有多少强度？
+            </h3>
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="intensity-after" class="text-sm font-medium text-slate-700" data-i18n="intensityAfterLabel">
+                  释放后的情绪强度
+                </label>
+                <span id="intensity-after-val" class="text-base font-bold text-emerald-800">3 / 10</span>
+              </div>
+              <input type="range" id="intensity-after" min="0" max="10" value="3" class="w-full accent-emerald-700 cursor-pointer" />
+            </div>
+            <p id="result-feedback" class="text-sm text-slate-700 leading-relaxed"></p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button type="button" id="loop-again-btn" class="px-6 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors" data-i18n="loopAgainBtn">
+              再做一轮释放（层层剥离）
+            </button>
+            <button type="button" id="new-topic-btn" class="px-6 py-3 rounded-xl border border-stone-300 bg-white hover:bg-stone-50 text-slate-800 font-semibold text-sm transition-colors" data-i18n="newTopicBtn">
+              换一个感受重新练习
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Basic Wants -->
+    <section id="wants" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900" data-i18n="wantsTitle">
+          情绪背后的四大基本欲望
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2" data-i18n="wantsSubtitle">
+          根据圣多纳释放法，许多反复出现的情绪都源于以下四种“匮乏感”。点击卡片可查看对应释放提问：
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="wants-grid"></div>
+      <div id="want-detail" class="mt-4 rounded-2xl bg-white border border-stone-200 p-5 text-sm text-slate-700 hidden"></div>
+    </section>
+
+    <!-- Method Origin & Principles -->
+    <section id="method" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+      <div class="rounded-3xl bg-stone-100/80 border border-stone-200 p-6 sm:p-10 grid md:grid-cols-2 gap-8 items-start">
+        <div class="space-y-4">
+          <h2 class="text-2xl font-bold text-slate-900" data-i18n="methodTitle">
+            什么是圣多纳释放法？
+          </h2>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed" data-i18n="methodP1">
+            圣多纳释放法（The Sedona Method）由莱斯特·莱文森（Lester Levenson）在 1952 年经历健康危机并自我探索后创立，随后由其学生海尔·德沃斯金（Hale Dwoskin）整理并推广。
+          </p>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed" data-i18n="methodP2">
+            它的核心洞察非常简单：面对负面情绪时，人们通常会“压抑”或“发泄”，但这两种方式都会消耗能量。释放法提供第三种选择——在当下如实接纳并松开它。
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl border border-stone-200 p-6 space-y-4">
+          <h3 class="font-bold text-slate-900" data-i18n="diffTitle">与传统情绪管理的区别</h3>
+          <ul class="space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-700 font-bold mt-0.5">✓</span>
+              <span data-i18n="diff1">不需要反复追溯童年或分析原因，直接在当下处理感受本身</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-700 font-bold mt-0.5">✓</span>
+              <span data-i18n="diff2">允许说“不”——回答“不能”或“不愿意”也同样是有效觉察</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-700 font-bold mt-0.5">✓</span>
+              <span data-i18n="diff3">可在开会、通勤或睡前默念使用，每次仅需 1–3 分钟</span>
+            </li>
+          </ul>
+          <p class="text-xs text-slate-500 pt-2 border-t border-stone-100" data-i18n="disclaimer">
+            注：本页面为情绪自我觉察与练习引导工具，不能替代专业心理咨询或医疗诊断。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-6" data-i18n="faqTitle">常见问题</h2>
+      <div class="space-y-3" id="faq-list"></div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-16">
+      <div class="rounded-3xl bg-emerald-800 text-white p-8 sm:p-12 text-center space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-bold" data-i18n="bottomCtaTitle">
+          想系统掌握圣多纳释放法？
+        </h2>
+        <p class="text-emerald-100 max-w-xl mx-auto text-sm sm:text-base" data-i18n="bottomCtaDesc">
+          欢迎预约线上共修体验或留下你的联系方式，我们将在开课前发送练习手册与参与链接。
+        </p>
+        <div class="pt-2">
+          <button type="button" id="open-cta-bottom" class="px-7 py-3.5 rounded-xl bg-white text-emerald-900 hover:bg-emerald-50 font-semibold text-base transition-colors" data-i18n="bottomCtaBtn">
+            预约共修与领取练习手册
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-200 py-8 text-center text-xs text-slate-500">
+    <p data-i18n="footerText">圣多纳释放法练习指南 · 静态网页原型（支持移动端浏览）</p>
+  </footer>
+
+  <!-- Registration / CTA Modal -->
+  <div id="cta-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-xl space-y-4 relative">
+      <button type="button" id="close-modal-btn" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-xl leading-none" aria-label="Close">×</button>
+      <h3 class="text-xl font-bold text-slate-900" data-i18n="modalTitle">预约共修体验</h3>
+      <p class="text-sm text-slate-600" data-i18n="modalDesc">
+        填写以下信息即可登记体验意向（部署到 Cloudflare 时可替换为你的 Google Forms 实际链接）。
+      </p>
+      <form id="cta-form" class="space-y-3">
+        <div>
+          <label for="reg-name" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="modalNameLabel">称呼</label>
+          <input id="reg-name" type="text" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+        <div>
+          <label for="reg-contact" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="modalContactLabel">邮箱或微信号</label>
+          <input id="reg-contact" type="text" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors" data-i18n="modalSubmit">
+          提交预约
+        </button>
+      </form>
+      <div id="modal-success" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 p-4 text-sm text-emerald-900"></div>
+    </div>
+  </div>
+
+  <script>
+    const i18n = {
+      zh: {
+        brand: '圣多纳释放法',
+        navPractice: '在线练习',
+        navWants: '四大核心欲望',
+        navMethod: '方法起源',
+        navFaq: '常见问题',
+        navCta: '加入共修',
+        heroBadge: '面向职场高压、焦虑内耗与睡前思绪过多人群',
+        heroTitle: '不必压抑情绪，也无需反复分析——用 3 分钟学会“放下”',
+        heroSubtitle: '圣多纳释放法（The Sedona Method）通过 4 个简单温和的自我提问，帮你在当下松开对焦虑、愤怒或控制欲的紧握，恢复内心平静与行动力。',
+        heroPrimaryBtn: '立即开始 3 分钟引导练习',
+        heroSecondaryBtn: '报名周末共修体验',
+        heroCardTitle: '握紧的拳头，只需松开手指',
+        heroCardDesc: '就像手里的笔一样，情绪并不是你本身，只是你此刻正抓着不放的感受。你随时可以选择允许它存在，然后轻轻放下。',
+        heroMetric1Title: '4 个提问',
+        heroMetric1Sub: '随时可用',
+        heroMetric2Title: '零门槛',
+        heroMetric2Sub: '无需冥想基础',
+        heroMetric3Title: '纯静态工具',
+        heroMetric3Sub: '隐私留存本地',
+        practiceTitle: '四步情绪释放交互练习',
+        practiceSubtitle: '无论回答“是”或“否”都完全正常，只需如实觉察当下的感受。',
+        roundLabel: '当前轮次',
+        emotionLabel: '1. 选择或输入此刻困扰你的感受',
+        customPlaceholder: '或者用一句话写下你现在的感受（例如：担心明天的汇报）',
+        intensityLabel: '2. 此刻情绪强度（1 = 很轻，10 = 非常强烈）',
+        startBtn: '进入第一步：觉察与允许',
+        backStep: '返回上一步',
+        resetPractice: '重新选择情绪',
+        resultTitle: '感受一下：现在这个情绪还有多少强度？',
+        intensityAfterLabel: '释放后的情绪强度',
+        loopAgainBtn: '再做一轮释放（层层剥离）',
+        newTopicBtn: '换一个感受重新练习',
+        wantsTitle: '情绪背后的四大基本欲望',
+        wantsSubtitle: '根据圣多纳释放法，许多反复出现的情绪都源于以下四种“匮乏感”。点击卡片可查看对应释放提问：',
+        methodTitle: '什么是圣多纳释放法？',
+        methodP1: '圣多纳释放法（The Sedona Method）由莱斯特·莱文森（Lester Levenson）在 1952 年经历健康危机并自我探索后创立，随后由其学生海尔·德沃斯金（Hale Dwoskin）整理并推广。',
+        methodP2: '它的核心洞察非常简单：面对负面情绪时，人们通常会“压抑”或“发泄”，但这两种方式都会消耗能量。释放法提供第三种选择——在当下如实接纳并松开它。',
+        diffTitle: '与传统情绪管理的区别',
+        diff1: '不需要反复追溯童年或分析原因，直接在当下处理感受本身',
+        diff2: '允许说“不”——回答“不能”或“不愿意”也同样是有效觉察',
+        diff3: '可在开会、通勤或睡前默念使用，每次仅需 1–3 分钟',
+        disclaimer: '注：本页面为情绪自我觉察与练习引导工具，不能替代专业心理咨询或医疗诊断。',
+        faqTitle: '常见问题',
+        bottomCtaTitle: '想系统掌握圣多纳释放法？',
+        bottomCtaDesc: '欢迎预约线上共修体验或留下你的联系方式，我们将在开课前发送练习手册与参与链接。',
+        bottomCtaBtn: '预约共修与领取练习手册',
+        footerText: '圣多纳释放法练习指南 · 静态网页原型（支持移动端浏览）',
+        modalTitle: '预约共修体验',
+        modalDesc: '填写以下信息即可登记体验意向（部署到 Cloudflare 时可替换为你的 Google Forms 实际链接）。',
+        modalNameLabel: '称呼',
+        modalContactLabel: '邮箱或微信号',
+        modalSubmit: '提交预约',
+        modalSuccess: '已收到您的登记信息！正式上线时可在此处直接跳转至 Google Forms 表单。',
+        presets: ['焦虑与担忧', '委屈与难过', '愤怒与烦躁', '拖延与抗拒', '害怕不被认可'],
+        steps: [
+          {
+            kicker: 'STEP 1 / 4 · 允许与接纳',
+            q: '此刻，你能允许自己如实感受“{emotion}”吗？',
+            hint: '不需要喜欢它，也不需要改变它。就像老朋友敲门一样，只是先允许这个感受在这里待一会儿。',
+            options: ['可以，我允许它存在', '有点抗拒，但我试着看看它']
+          },
+          {
+            kicker: 'STEP 2 / 4 · 能力觉察',
+            q: '你能放下“{emotion}”吗？',
+            hint: '这只是一个关于“能不能”的简单问题。无论答案是“能”还是“不能”，都请诚实回答。',
+            options: ['能', '暂时不能']
+          },
+          {
+            kicker: 'STEP 3 / 4 · 意愿觉察',
+            q: '你愿意放下“{emotion}”吗？',
+            hint: '比起继续抓着这个沉重的感受，你是否愿意给自己松一口气的机会？',
+            options: ['愿意', '还不太愿意']
+          },
+          {
+            kicker: 'STEP 4 / 4 · 当下决定',
+            q: '什么时候放下？',
+            hint: '“现在”永远是一个温和的邀请。深呼吸一次，看看手心是否已经松开了一些。',
+            options: ['现在', '等一会儿']
+          }
+        ],
+        wants: [
+          { title: '寻求认可', sub: 'Wanting Approval', q: '“我能放下想要获得他人认可（或自我批判）的念头吗？”' },
+          { title: '想要控制', sub: 'Wanting Control', q: '“我能放下想要改变现状、控制结果或他人的执念吗？”' },
+          { title: '追求安全感', sub: 'Wanting Security', q: '“我能放下对未知的恐惧，以及拼命抓取安全感的紧张吗？”' },
+          { title: '渴望分离/联结', sub: 'Wanting Separation', q: '“我能放下想要逃离人群、或过度证明自己与众不同的冲动吗？”' }
+        ],
+        faqs: [
+          { q: '如果我在“能放下吗”和“愿意吗”都回答“不能/不愿意”，怎么办？', a: '完全没关系！圣多纳释放法强调如实回答。承认“我现在还不想放下”本身就是一种松动，你可以接着问自己：“我能允许自己暂时不想放下吗？”' },
+          { q: '为什么有时候释放完一次，过一会儿情绪又回来了？', a: '情绪往往像洋葱一样有好几层。每次释放都会剥掉一层紧绷感，多循环 2–3 轮通常会感到明显轻松。' },
+          { q: '这个网站需要联网调用 AI 或保存我的隐私吗？', a: '不需要。本页面为纯静态前端网页，所有练习选择均只保存在您当前的浏览器内存中，不会上传任何个人情绪记录。' }
+        ]
+      },
+      ko: {
+        brand: '세도나 메서드',
+        navPractice: '실습하기',
+        navWants: '4가지 기본 욕구',
+        navMethod: '원리와 유래',
+        navFaq: '자주 묻는 질문',
+        navCta: '모임 신청',
+        heroBadge: '일상 스트레스·불안·생각이 많은 분들을 위한 감정 내려놓기 가이드',
+        heroTitle: '감정을 억누르거나 분석하지 말고, 3분 만에 가볍게 ‘내려놓기’',
+        heroSubtitle: '세도나 메서드(The Sedona Method)의 부드러운 4가지 질문을 따라가며 지금 이 순간 불안·분노·통제 욕구를 놓아주고 마음의 여유를 회복해 보세요.',
+        heroPrimaryBtn: '3분 가이드 실습 시작하기',
+        heroSecondaryBtn: '주말 실습 모임 신청',
+        heroCardTitle: '꽉 쥔 손에서 펜을 놓아주는 것처럼',
+        heroCardDesc: '감정은 나 자신이 아니라, 지금 손에 쥐고 있는 하나의 경험일 뿐입니다. 언제든 그 감정을 있는 그대로 허용하고 천천히 놓아줄 수 있습니다.',
+        heroMetric1Title: '4가지 질문',
+        heroMetric1Sub: '언제 어디서나',
+        heroMetric2Title: '입문 친화',
+        heroMetric2Sub: '명상 경험 불필요',
+        heroMetric3Title: '정적 웹 도구',
+        heroMetric3Sub: '개인정보 저장 없음',
+        practiceTitle: '4단계 감정 내려놓기 인터랙티브 실습',
+        practiceSubtitle: '“예” 또는 “아니오” 어떤 답을 선택해도 괜찮습니다. 지금 느껴지는 그대로 답해 보세요.',
+        roundLabel: '현재 라운드',
+        emotionLabel: '1. 지금 마음을 무겁게 하는 감정을 선택하거나 적어보세요',
+        customPlaceholder: '직접 입력 예: 내일 발표가 걱정됨',
+        intensityLabel: '2. 현재 감정의 강도 (1 = 아주 약함, 10 = 매우 강함)',
+        startBtn: '1단계 시작: 알아차리고 허용하기',
+        backStep: '이전 단계',
+        resetPractice: '감정 다시 고르기',
+        resultTitle: '지금 이 순간, 그 감정의 강도는 어느 정도인가요?',
+        intensityAfterLabel: '실습 후 감정 강도',
+        loopAgainBtn: '한 번 더 반복하기 (양파 껍질 벗기기)',
+        newTopicBtn: '다른 감정으로 새로 시작하기',
+        wantsTitle: '감정 뒤에 숨은 4가지 기본 욕구',
+        wantsSubtitle: '세도나 메서드에서는 반복되는 감정의 뿌리를 네 가지 욕구(결핍감)로 바라봅니다. 카드를 눌러 확인해 보세요:',
+        methodTitle: '세도나 메서드란?',
+        methodP1: '세도나 메서드(The Sedona Method)는 1952년 레스터 레벤슨(Lester Levenson)이 건강 위기를 극복하며 발견한 내면의 자유 원리에서 시작되었고, 제자 헤일 도스킨(Hale Dwoskin)이 체계화해 널리 알렸습니다.',
+        methodP2: '사람들은 흔히 불쾌한 감정을 ‘억압’하거나 ‘표출’하지만 두 방식 모두 에너지를 소모합니다. 세도나 메서드는 지금 이 자리에서 감정을 허용하고 내려놓는 세 번째 선택을 제안합니다.',
+        diffTitle: '기존 감정 관리와의 차이점',
+        diff1: '과거의 원인을 끝없이 분석하지 않고 지금 느껴지는 감정 자체를 다룹니다',
+        diff2: '“아니오”라고 답해도 괜찮으며, 솔직한 알아차림 자체가 해방의 시작입니다',
+        diff3: '회의 중이나 출퇴근길, 잠들기 전에도 1~3분 만에 조용히 실천할 수 있습니다',
+        disclaimer: '안내: 본 페이지는 자기 성찰 및 감정 이완 가이드 도구이며, 전문적인 의학·심리 치료를 대체하지 않습니다.',
+        faqTitle: '자주 묻는 질문',
+        bottomCtaTitle: '세도나 메서드를 함께 연습해 보고 싶다면?',
+        bottomCtaDesc: '온라인 소규모 실습 모임에 신청하시면 시작 전 안내 링크와 연습 노트를 보내드립니다.',
+        bottomCtaBtn: '실습 모임 신청하기',
+        footerText: '세도나 메서드 실습 가이드 · 정적 웹 프로토콜(모바일 최적화)',
+        modalTitle: '실습 모임 신청',
+        modalDesc: '아래 정보를 입력해 신청 의사를 남겨주세요. (Cloudflare 배포 시 실제 Google Forms 링크로 연결할 수 있습니다.)',
+        modalNameLabel: '이름 / 닉네임',
+        modalContactLabel: '이메일 또는 연락처',
+        modalSubmit: '신청 완료',
+        modalSuccess: '신청이 접수되었습니다! 실제 배포 시 Google Forms 설문 링크로 바로 연결할 수 있습니다.',
+        presets: ['불안과 걱정', '서운함과 슬픔', '짜증과 분노', '미루고 싶은 저항감', '인정받고 싶은 마음'],
+        steps: [
+          {
+            kicker: 'STEP 1 / 4 · 허용하기',
+            q: '지금 이 순간, “{emotion}”이라는 감정을 있는 그대로 허용할 수 있나요?',
+            hint: '좋아하거나 동의할 필요는 없습니다. 그저 손님이 찾아온 것처럼 잠시 머물 수 있게 두어 보세요.',
+            options: ['네, 허용할 수 있습니다', '조금 불편하지만 바라볼게요']
+          },
+          {
+            kicker: 'STEP 2 / 4 · 가능성 묻기',
+            q: '“{emotion}”을(를) 내려놓을 수 있나요?',
+            hint: '할 수 있는지 없는지만 가볍게 물어보는 질문입니다. 솔직한 첫 느낌대로 답해 주세요.',
+            options: ['내려놓을 수 있어요', '지금은 잘 안 돼요']
+          },
+          {
+            kicker: 'STEP 3 / 4 · 의지 묻기',
+            q: '“{emotion}”을(를) 내려놓고 싶나요?',
+            hint: '이 무거운 느낌을 계속 붙잡고 있기보다, 조금 더 가벼워지는 쪽을 선택해 보겠나요?',
+            options: ['네, 내려놓고 싶어요', '아직은 망설여져요']
+          },
+          {
+            kicker: 'STEP 4 / 4 · 시점 정하기',
+            q: '언제 내려놓을까요?',
+            hint: '“지금”은 언제나 열려 있는 초대입니다. 깊게 숨을 한 번 내쉬며 손의 힘을 빼보세요.',
+            options: ['지금 당장', '조금 이따가']
+          }
+        ],
+        wants: [
+          { title: '인정 욕구', sub: 'Wanting Approval', q: '“타인의 인정이나 내 안의 자기 비난을 내려놓을 수 있나요?”' },
+          { title: '통제 욕구', sub: 'Wanting Control', q: '“상황이나 상대를 내 뜻대로 바꾸려는 마음을 내려놓을 수 있나요?”' },
+          { title: '안전 욕구', sub: 'Wanting Security', q: '“불확실함에 대한 두려움과 과도한 긴장을 내려놓을 수 있나요?”' },
+          { title: '분리/연결 욕구', sub: 'Wanting Separation', q: '“혼자 동떨어지려 하거나 특별해지려는 마음을 내려놓을 수 있나요?”' }
+        ],
+        faqs: [
+          { q: '“내려놓을 수 있나요?”에 ‘아니오’라고 답해도 효과가 있나요?', a: '네! 세도나 메서드에서는 솔직하게 답하는 것이 가장 중요합니다. ‘지금은 놓고 싶지 않다’고 인정하는 것만으로도 감정의 고착이 풀리기 시작합니다.' },
+          { q: '한 번 실습했는데 감정이 다시 올라오는 이유는 무엇인가요?', a: '감정은 양파 껍질처럼 여러 층으로 겹쳐 있는 경우가 많습니다. 2~3라운드 반복해서 질문하면 훨씬 편안해집니다.' },
+          { q: '입력한 감정 내용이 서버에 저장되나요?', a: '아니요. 본 사이트는 AI API나 서버 DB 없이 동작하는 정적 페이지로, 모든 내용은 현재 브라우저 화면에만 머뭅니다.' }
+        ]
+      }
+    };
+
+    const state = {
+      lang: 'zh',
+      emotion: '焦虑与担忧',
+      intensityBefore: 6,
+      step: 0, // 0=setup, 1..4=questions, 5=result
+      intensityAfter: 3,
+      rounds: 1,
+      selectedWant: null
+    };
+
+    const el = (id) => document.getElementById(id);
+
+    function renderAll() {
+      const t = i18n[state.lang];
+      document.documentElement.lang = state.lang === 'zh' ? 'zh-CN' : 'ko';
+
+      // Language toggle styling
+      el('btn-zh').className = state.lang === 'zh'
+        ? 'px-2.5 py-1 rounded-md bg-emerald-700 text-white transition-colors'
+        : 'px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition-colors';
+      el('btn-ko').className = state.lang === 'ko'
+        ? 'px-2.5 py-1 rounded-md bg-emerald-700 text-white transition-colors'
+        : 'px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition-colors';
+
+      // Static text translations
+      document.querySelectorAll('[data-i18n]').forEach((node) => {
+        const key = node.getAttribute('data-i18n');
+        if (t[key]) node.textContent = t[key];
+      });
+      el('custom-emotion').placeholder = t.customPlaceholder;
+      el('round-count').textContent = String(state.rounds);
+
+      // Presets
+      const presetWrap = el('emotion-presets');
+      presetWrap.innerHTML = '';
+      t.presets.forEach((label) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const active = state.emotion === label;
+        btn.className = active
+          ? 'px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-emerald-700 text-white transition-colors'
+          : 'px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-stone-100 hover:bg-stone-200 text-slate-700 transition-colors';
+        btn.textContent = label;
+        btn.addEventListener('click', () => {
+          state.emotion = label;
+          el('custom-emotion').value = '';
+          renderAll();
+        });
+        presetWrap.appendChild(btn);
+      });
+
+      // Wants grid
+      const wantsGrid = el('wants-grid');
+      wantsGrid.innerHTML = '';
+      t.wants.forEach((w, idx) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        const active = state.selectedWant === idx;
+        card.className = `text-left rounded-2xl border p-5 transition-all ${
+          active ? 'bg-emerald-50 border-emerald-600 shadow-sm' : 'bg-white border-stone-200 hover:border-emerald-400'
+        }`;
+        card.innerHTML = `
+          <div class="text-xs font-semibold text-emerald-800 mb-1">${w.sub}</div>
+          <div class="text-base font-bold text-slate-900">${w.title}</div>
+        `;
+        card.addEventListener('click', () => {
+          state.selectedWant = state.selectedWant === idx ? null : idx;
+          renderAll();
+        });
+        wantsGrid.appendChild(card);
+      });
+
+      const wantDetail = el('want-detail');
+      if (state.selectedWant !== null && t.wants[state.selectedWant]) {
+        wantDetail.textContent = t.wants[state.selectedWant].q;
+        wantDetail.classList.remove('hidden');
+      } else {
+        wantDetail.classList.add('hidden');
+      }
+
+      // FAQ list
+      const faqList = el('faq-list');
+      faqList.innerHTML = '';
+      t.faqs.forEach((item) => {
+        const details = document.createElement('details');
+        details.className = 'group rounded-2xl bg-white border border-stone-200 px-5 py-4';
+        details.innerHTML = `
+          <summary class="cursor-pointer font-semibold text-slate-900 text-sm sm:text-base list-none flex items-center justify-between gap-4">
+            <span>${item.q}</span>
+            <span class="text-emerald-700 font-bold text-lg group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">${item.a}</p>
+        `;
+        faqList.appendChild(details);
+      });
+
+      // Practice step visibility
+      el('step-setup').classList.toggle('hidden', state.step !== 0);
+      el('step-guided').classList.toggle('hidden', state.step < 1 || state.step > 4);
+      el('step-result').classList.toggle('hidden', state.step !== 5);
+
+      if (state.step >= 1 && state.step <= 4) {
+        const s = t.steps[state.step - 1];
+        const currentEmotion = el('custom-emotion').value.trim() || state.emotion;
+        el('active-focus-pill').textContent = currentEmotion;
+        el('step-indicator').textContent = `${state.step} / 4`;
+        el('progress-bar').style.width = `${state.step * 25}%`;
+        el('question-kicker').textContent = s.kicker;
+        el('question-text').textContent = s.q.replace('{emotion}', currentEmotion);
+        el('question-hint').textContent = s.hint;
+
+        const ansWrap = el('answer-buttons');
+        ansWrap.innerHTML = '';
+        s.options.forEach((opt, i) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = i === 0
+            ? 'px-6 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm sm:text-base transition-colors'
+            : 'px-6 py-3 rounded-xl border border-stone-300 bg-white hover:bg-stone-50 text-slate-800 font-semibold text-sm sm:text-base transition-colors';
+          b.textContent = opt;
+          b.addEventListener('click', () => {
+            state.step += 1;
+            if (state.step === 5) {
+              state.intensityAfter = Math.max(0, state.intensityBefore - 3);
+              el('intensity-after').value = String(state.intensityAfter);
+              el('intensity-after-val').textContent = `${state.intensityAfter} / 10`;
+            }
+            renderAll();
+          });
+          ansWrap.appendChild(b);
+        });
+      }
+
+      if (state.step === 5) {
+        const diff = state.intensityBefore - state.intensityAfter;
+        const msg = state.lang === 'zh'
+          ? (diff > 0
+              ? `你的情绪强度从 ${state.intensityBefore} 降到了 ${state.intensityAfter}。如果还有余留，可以再做一轮释放。`
+              : `当前强度为 ${state.intensityAfter}/10。有时再多循环一两轮，松动感会更明显。`)
+          : (diff > 0
+              ? `감정 강도가 ${state.intensityBefore}에서 ${state.intensityAfter}(으)로 내려갔습니다. 남은 느낌이 있다면 한 라운드 더 진행해 보세요.`
+              : `현재 강도는 ${state.intensityAfter}/10입니다. 1~2라운드 더 반복하면 긴장이 서서히 풀립니다.`);
+        el('result-feedback').textContent = msg;
+      }
+    }
+
+    // Event bindings
+    el('btn-zh').addEventListener('click', () => {
+      state.lang = 'zh';
+      if (i18n.ko.presets.includes(state.emotion)) state.emotion = i18n.zh.presets[0];
+      renderAll();
+    });
+    el('btn-ko').addEventListener('click', () => {
+      state.lang = 'ko';
+      if (i18n.zh.presets.includes(state.emotion)) state.emotion = i18n.ko.presets[0];
+      renderAll();
+    });
+
+    el('intensity-before').addEventListener('input', (e) => {
+      state.intensityBefore = Number(e.target.value);
+      el('intensity-before-val').textContent = `${state.intensityBefore} / 10`;
+    });
+
+    el('intensity-after').addEventListener('input', (e) => {
+      state.intensityAfter = Number(e.target.value);
+      el('intensity-after-val').textContent = `${state.intensityAfter} / 10`;
+      renderAll();
+    });
+
+    el('start-release-btn').addEventListener('click', () => {
+      state.step = 1;
+      renderAll();
+    });
+
+    el('back-step-btn').addEventListener('click', () => {
+      state.step = Math.max(0, state.step - 1);
+      renderAll();
+    });
+
+    el('reset-btn').addEventListener('click', () => {
+      state.step = 0;
+      state.rounds = 1;
+      renderAll();
+    });
+
+    el('loop-again-btn').addEventListener('click', () => {
+      state.rounds += 1;
+      state.intensityBefore = state.intensityAfter;
+      el('intensity-before').value = String(state.intensityBefore);
+      el('intensity-before-val').textContent = `${state.intensityBefore} / 10`;
+      state.step = 1;
+      renderAll();
+    });
+
+    el('new-topic-btn').addEventListener('click', () => {
+      state.step = 0;
+      state.rounds = 1;
+      state.intensityBefore = 6;
+      el('intensity-before').value = '6';
+      el('intensity-before-val').textContent = '6 / 10';
+      el('custom-emotion').value = '';
+      renderAll();
+    });
+
+    // Modal controls
+    const openModal = () => {
+      el('cta-modal').classList.remove('hidden');
+      el('cta-modal').classList.add('flex');
+      el('modal-success').classList.add('hidden');
+    };
+    const closeModal = () => {
+      el('cta-modal').classList.add('hidden');
+      el('cta-modal').classList.remove('flex');
+    };
+    el('open-cta-nav').addEventListener('click', openModal);
+    el('open-cta-hero').addEventListener('click', openModal);
+    el('open-cta-bottom').addEventListener('click', openModal);
+    el('close-modal-btn').addEventListener('click', closeModal);
+    el('cta-modal').addEventListener('click', (e) => {
+      if (e.target === el('cta-modal')) closeModal();
+    });
+    el('cta-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      el('modal-success').textContent = i18n[state.lang].modalSuccess;
+      el('modal-success').classList.remove('hidden');
+      el('cta-form').reset();
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
